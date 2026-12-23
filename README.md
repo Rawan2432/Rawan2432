@@ -1,6 +1,6 @@
 # Hi, I'm Rawan Alaa 👋
 
-CS student based in Mansoura, Egypt, building toward a **remote junior data / BI analyst** role — with a longer-term interest in data science and AI engineering.
+CS student based in Mansoura, Egypt, building toward **remote junior data / BI analyst and machine learning engineer** roles — with a longer-term interest in data science and AI engineering.
 
 I like turning messy data into clear answers: cleaning it, exploring it, and presenting findings people can actually use.
 
@@ -36,9 +36,9 @@ Interactive app comparing six regression models for house price prediction.
 ## What I'm working on
 
 - A SQL analysis project and a Power BI dashboard to showcase BI skills
-- Weekly practice in Excel, SQL, and Python as I prepare for junior analyst roles
+- Weekly practice in Excel, SQL, Python, and machine learning as I prepare for junior analyst and ML roles
 
 ## Let's connect
 
 - GitHub: [@Rawan2432](https://github.com/Rawan2432)
-- Open to remote junior data/BI analyst opportunities and internships
+- Open to remote junior data/BI analyst and machine learning engineer opportunities and internships
