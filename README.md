@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Rawan Alaa 👋
 
-<!--
-**Rawan2432/Rawan2432** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student based in Mansoura, Egypt, building toward a **remote junior data / BI analyst** role — with a longer-term interest in data science and AI engineering.
 
-Here are some ideas to get you started:
+I like turning messy data into clear answers: cleaning it, exploring it, and presenting findings people can actually use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- **Languages & tools:** Python, SQL, Excel, Power BI, Git & GitHub
+- **Data libraries:** pandas, NumPy, scikit-learn
+- **Currently strengthening:** SQL for analysis, dashboard design in Power BI, and statistics for data analysis
+
+## Featured project
+
+### [Student Score Predictor](https://github.com/Rawan2432/student-score-predictor)
+Predicts student exam scores from study habits and lifestyle factors using a dataset of 6,607 students.
+
+- Built a scikit-learn pipeline with imputation, one-hot encoding, and feature scaling
+- Trained a linear regression model (80/20 train-test split)
+- Results: **MAE 1.92 · RMSE 2.53 · R² 0.67**
+
+### [Diabetes EDA & Machine Learning](https://github.com/Rawan2432/diabetes-eda-machine-learning)
+Exploratory analysis and Random Forest classification on a 1,000-record diabetes dataset.
+
+- Compared stratified vs patient-group evaluation to check for patient leakage (98.1% accuracy on the stricter group split)
+- Ran an HbA1c feature-ablation experiment and interpreted feature importance
+- Reported macro F1 and balanced accuracy alongside accuracy because the classes are imbalanced
+
+## What I'm working on
+
+- A SQL analysis project and a Power BI dashboard to showcase BI skills
+- Weekly practice in Excel, SQL, and Python as I prepare for junior analyst roles
+
+## Let's connect
+
+- GitHub: [@Rawan2432](https://github.com/Rawan2432)
+- Open to remote junior data/BI analyst opportunities and internships
