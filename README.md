@@ -26,6 +26,13 @@ Exploratory analysis and Random Forest classification on a 1,000-record diabetes
 - Ran an HbA1c feature-ablation experiment and interpreted feature importance
 - Reported macro F1 and balanced accuracy alongside accuracy because the classes are imbalanced
 
+### [Boston House Price Prediction — Streamlit App](https://github.com/Rawan2432/boston-house-price-streamlit)
+Interactive app comparing six regression models for house price prediction.
+
+- Gradient Boosting performed best (R² 0.913, MAE ≈ $1,900), ahead of Random Forest and linear models
+- Editable feature inputs with dataset medians and ranges, predictions shown in dollars
+- Built with Streamlit, pandas, and scikit-learn pipelines
+
 ## What I'm working on
 
 - A SQL analysis project and a Power BI dashboard to showcase BI skills
